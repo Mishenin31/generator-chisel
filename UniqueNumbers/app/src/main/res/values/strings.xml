@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Генератор уникальных чисел</string>
+
+    <string name="label_count">Количество чисел (от 1 до 10000)</string>
+    <string name="hint_count">Например, 100</string>
+    <string name="label_min">Минимальное значение</string>
+    <string name="hint_min">Например, 1</string>
+    <string name="label_max">Максимальное значение</string>
+    <string name="hint_max">Например, 10000</string>
+
+    <string name="btn_generate">Сгенерировать</string>
+
+    <string name="result_header">Сгенерировано уникальных чисел: %1$d</string>
+    <string name="result_placeholder">Результат появится здесь</string>
+    <string name="error_invalid_input">Заполните все поля корректными целыми числами</string>
+</resources>
